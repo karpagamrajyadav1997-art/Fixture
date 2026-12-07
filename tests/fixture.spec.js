@@ -13,6 +13,7 @@ test ('validate fixture', async({loginpage})=>{
     await expect(text).toHaveText("Welcome to Adactin Group of Hotels")
 
     
+    
 
 
 })
